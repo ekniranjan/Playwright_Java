@@ -1,0 +1,49 @@
+
+------commands to execute automation scripts from terminal--------
+
+1. -->mvn clean test
+
+***cleans previous build results
+***compiles and runs all @Test classes in src/test/java
+***for running the full suite
+
+2.-->  mvn -Dtest=LoginTest test
+
+*** run a specific test class
+*** LoginTest = class name
+*** runs only LoginTest.java
+
+3.--> mvn -Dtest=LoginTest#loginTest test
+
+*** run Specific method in a Test Class
+*** Format : ClassName#methodName
+***  LoginTest-->it is a class name 
+     loginTest -->this is a method name
+     
+4.--> mvn clean test -DsuiteXmlFile=testng.xml
+
+***  this will execute testng suite file
+***  run Tests using testng.xml
+***  Good for running test groups,parallel tests,etc
+  
+  
+  -->git repo for this project
+  https://github.com/ekniranjan/Playwright_Java.git   
+  
+  1,install git
+  2. create .gitignore file in project //we can add the details of what files should be ignored and what should push 
+  3.open git bash from project folder
+  
+  //below commands to initialize git
+   git config --global user.email "your github email"
+  git config --global user.name " your github username(ex:ekniranjan)"
+  git init
+  
+  //
+  //add everything
+  git add .
+  
+  git commit -m "my first commit"
+  
+  
+  
